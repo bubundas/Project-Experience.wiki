@@ -1,6 +1,6 @@
 **Duration:**	Feb 2011 – Dec 2015
-Tools:	Microsoft BI suits (SSAS, SQL Server, MDX, SSIS and SSRS version 2008 R2), Oracle 11g, Informatica, customised web portal 
-Project Abstract:	
+
+**Project Abstract:**
 Build next generation business intelligence reporting platform for PB & WM (BI2)  to provide integrated view of clients over different businesses like sales, credits, client profitability, and performance and also to provide rich end user experience of standard reporting and business analytics. 
 It serves 8000 PB & WM end users which includes Client managers, controllers, sales forces, market heads across the bank with average of daily usage of 800 users.
 Role:
@@ -10,3 +10,5 @@ o	Design architecture, design and define data integration strategy, data quality
 o	Performance optimisation of Cubes, MDX
 o	Coordinate/manage with various other IT/Business organisations, Architects, Business, Requirement and test engineers for various deliveries
 o	Manage day to day operations which includes production support, release management, environment management, stability and performance.
+
+**Tools:**	Microsoft BI suits (SSAS, SQL Server, MDX, SSIS and SSRS version 2008 R2), Oracle 11g, Informatica, customised web portal
