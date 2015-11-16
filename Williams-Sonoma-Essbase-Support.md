@@ -1,12 +1,11 @@
-Duration:	February 2005- March 2006 and August 2006 – October 2006 (16 Months)
+**Duration**:	February 2005- March 2006 and August 2006 – October 2006 (16 Months)
 
-Tools:	Hyperion Essbase/Entreprise Analytic Services 7x, ORACLE
+**Tools:**	Hyperion Essbase/Entreprise Analytic Services 7x, ORACLE
 
-Project Abstract:
-
+**Project Abstract:**
 This business performance management tool is used in the areas of Corporate Finance, IT Finance and Returns Analysis. The various business processes that pertain to this system include Accounting Close, Budgeting, Forecasting, 3-Year Planning, Guidance/Shadow Planning, IT financial planning/analysis, as well as returns reporting and analysis. 
 
-Role:	As a Hyperion Consultant,  Indranil was involved in
+**Role:**	As a Hyperion Consultant,  Indranil was involved in
 
 * Providing solutions to the client’s requirements which involve design/modification of Essbase cubes, maintenance of data integrity
 * Support various accounting process like monthly/qtrly/yearly accounting close, budgeting, forecasting etc
