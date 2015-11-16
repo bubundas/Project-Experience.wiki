@@ -9,5 +9,6 @@ RBI maintains central data warehouse of regulatory and sample survey data receiv
 * Develop VB, FoxPro scripts to load data, check validity and compilation/ calculation
 * Analyse the data whether it conforms to business rules.
 * Preparation of data for the publications of Banks and provide necessary inputs in various research activity
+* Develop several utility tool to facilitate data integration activities. 
 
-**Tools:**	ORACLE 8i, VB and FoxPro
+**Tools:**	ORACLE 8i, Visual Basic and FoxPro
