@@ -10,6 +10,7 @@ It serves 8000 PB & WM end users which includes Client managers, controllers, sa
 * Design architecture, design and define data integration strategy, data quality strategy, data modelling of DataMart, SSAS cubes, SSIS and reports
 * Performance optimisation of Cubes, MDX
 * Coordinate/manage with various other IT/Business organisations, Architects, Business, Requirement and test engineers for various deliveries
-* Manage day to day operations which includes production support, release management, environment management, stability and performance.
+* Engineered automation, platform stability and improved  performance.
+* Established process around operations which includes production support, release management, environment management.
 
 **Tools:**	Microsoft BI suits (SSAS, SQL Server, MDX, SSIS and SSRS version 2008 R2), Oracle 11g, Informatica, customised web portal
