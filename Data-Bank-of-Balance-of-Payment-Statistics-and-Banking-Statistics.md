@@ -1,6 +1,7 @@
 **Duration:**	March 1998- November 2002
 
 **Project Abstract:**		
+RBI maintains central data warehouse of regulatory and sample survey data received form all banks operating in India.
 Online monitoring the receipt position of data from various banks and checking consistency, quality in terms of business rules.  Loading the same into Fox-Pro, ORACLE database. Online processing of the same for extracting required information for publications and research activity.
 
 **Role:**
