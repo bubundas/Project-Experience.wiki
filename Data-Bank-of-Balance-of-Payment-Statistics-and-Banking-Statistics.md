@@ -1,8 +1,7 @@
 **Duration:**	March 1998- November 2002
 
 **Project Abstract:**		
-RBI maintains central data warehouse of regulatory and sample survey data received form all banks operating in India.
-Online monitoring the receipt position of data from various banks and checking consistency, quality in terms of business rules.  Loading the same into Fox-Pro, ORACLE database. Online processing of the same for extracting required information for publications and research activity.
+RBI maintains central data warehouse of regulatory and sample survey data received form all banks operating in India. Which in turn processed and consolidated for external and internal reporting and also used for off site supervision. Online monitoring the receipt position of data from various banks and data integration, quality checks, cross checks with other reports.  Loading the same into Fox-Pro, ORACLE database. Online processing of the same for extracting required information for publications and research activity.
 
 **Role:**
 * Data processing which includes data cleansing, quality checks, data compilation/tabulation received from various bank branches (more than 50 banks and several feeds) also generate automated reports on data quality, profile data submitted by banks.
