@@ -7,7 +7,8 @@ Build integrated MIS on all commercial banks' Banking data, which would provide 
 
 **Role:**	As data owner Indranil was involved in
 
-* defining Data quality requirements, implemented & enforced quality assessments process and standard of quality 
+* Defining data quality requirements, implemented & enforced quality assessments process and standard of quality
+* Supported various strategic initiative by ensuring strong data profiling and establishing standard of data 
 * Maintain / enhance master database of Bank branches (master office file)
 * Initial analysis and preparation of system concepts and approach.
 * Design high level architecture and define data integration strategy. 
