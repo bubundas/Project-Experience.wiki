@@ -19,8 +19,8 @@
 ***
 Has extensive hands-on experience in various tools and programming language
 
-Python, R, SSAS, MonogoDB
+Tools and programming languages: Microsoft BI suits (SSAS, MDX, SSIS,SSRS) , Hyperion System 9, Python, R, Mongo DB, Business Objects, Informatica and Oracle, C, Visual Basics & SAS.
 
-Microsoft BI suit 2008 R2 (SSAS, MDX,  SSIS, SSRS and SQL Server)
 
-Oracle – Hyperion System 9, Informatica, Business Objects.
+**Project management, agile methodology delivery and engagement management**
+
