@@ -12,4 +12,4 @@ The DWH AP is the strategic platform on the Swiss Banking IT Platform for all re
 * Analysis to evaluate the scalability for the current DW environment to meet future needs
 * Recommending feasible solution to eliminate performance issues and evaluation of output against set benchmarks
 
-** Tools:** Informatica 7.1.4, Oracle 10g, UNIX, Erwin
+**Tools:** Informatica 7.1.4, Oracle 10g, UNIX, Erwin
