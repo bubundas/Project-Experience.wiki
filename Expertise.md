@@ -14,3 +14,11 @@
 *Leading end to end setup of BI2 MSBI platform (layered installation), complex security setup coarse and fine grain security, ETL execution framework, Kerberos based authentication setup.
 * Worked on data processing, master data management, statistical analysis, analytical reporting, and data visualisation.
 
+**Tools and Programming Language**
+
+***
+
+Python, R, MonogoDB
+Microsoft BI suit 2008 R2 (SSAS, SSIS, SSRS and SQL Server)
+Oracle – Hyperion System 9
+Informatica, Business Objects, 
