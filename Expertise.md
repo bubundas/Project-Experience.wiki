@@ -7,10 +7,10 @@
 
 **DW & BI Architecture, data management, integration and std. reporting, OLAP (Mulit dimensional DB)**
 ***
-	He has been involved and worked in solution architecture, data architecture/management, data integration, data security, data quality, data workflow/batch processing, quality management, data modelling, ETL strategy, Essbase & Microsoft multi dimensional (OLAP) cube design, report design, application security design, development and implementation.
-	Business analysis, requirement analysis and define solution.
-	Defined framework, standards guidelines and also to ensure the compliance. 
-	Indranil has been involved in end to end Business Intelligence application architecture and implementation which include cross technologies like Informatica Power Center, Oracle and Microsoft BI suit. 
-	Leading end to end setup of BI2 MSBI platform (layered installation), complex security setup coarse and fine grain security, ETL execution framework, Kerberos based authentication setup.
-	Worked on data processing, master data management, statistical analysis, analytical reporting, and data visualisation.
+* He has been involved and worked in solution architecture, data architecture/management, data integration, data security, data quality, data workflow/batch processing, quality management, data modelling, ETL strategy, Essbase & Microsoft multi dimensional (OLAP) cube design, report design, application security design, development and implementation.
+* Business analysis, requirement analysis and define solution.
+* Defined framework, standards guidelines and also to ensure the compliance. 
+* Indranil has been involved in end to end Business Intelligence application architecture and implementation which include cross technologies like Informatica Power Center, Oracle and Microsoft BI suit. 
+*Leading end to end setup of BI2 MSBI platform (layered installation), complex security setup coarse and fine grain security, ETL execution framework, Kerberos based authentication setup.
+* Worked on data processing, master data management, statistical analysis, analytical reporting, and data visualisation.
 
