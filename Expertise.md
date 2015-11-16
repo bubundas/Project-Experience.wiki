@@ -18,7 +18,9 @@
 
 ***
 Has extensive hands-on experience in various tools and programming language
-Python, R, MonogoDB
+
+Python, R, SSAS, MonogoDB
+
 Microsoft BI suit 2008 R2 (SSAS, MDX,  SSIS, SSRS and SQL Server)
-Oracle – Hyperion System 9
-Informatica, Business Objects.
+
+Oracle – Hyperion System 9, Informatica, Business Objects.
