@@ -6,12 +6,13 @@ It serves 8000 PB & WM end users which includes Client managers, controllers, sa
 
 **Role:** Indranil was involved in following
 
+* Devised end to end reporting platform framework data integration, data quality management, data processing from various sources.  
 * Development lead, business analysis, architecture and implementation of DataMart, SSAS cubes, reports
 * Design architecture, design and define data integration strategy, data quality strategy, data modelling of DataMart, SSAS cubes, SSIS and reports
 * Performance optimisation of Cubes, MDX
 * Coordinate/manage with various other IT/Business organisations, Architects, Business, Requirement and test engineers for various deliveries
-* Engineered automation, platform stability and improved  performance.
-* Established process around operations which includes production support, release management, environment management.
-* Helped team successfully transition into agile delivery framework.
+* Engineered automation, platform stability and yielded performance
+* Established process around operations which includes production support, release management, environment management
+* Helped team successfully transition into agile delivery framework
 
 **Tools:**	Microsoft BI suits (SSAS, SQL Server, MDX, SSIS and SSRS version 2008 R2), Oracle 11g, Informatica, customised web portal
