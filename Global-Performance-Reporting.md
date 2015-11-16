@@ -2,7 +2,9 @@
 
 **Project Abstract:**
 Global Performance reporting is reporting and analytical platform of the bank across the globe in Private Banking area.  It also provides MIS support to the users of Business community.
-Role: 	As a Hyperion Essbase Architect and consultant Indranil was involved in 
+
+**Role:** 	As a Hyperion Essbase Architect and consultant Indranil was involved in 
+* Data analysis and integration
 * Analyse business requirement and participate in architecture/design cube, Reports and ETL process.
 * Defining staging area requirements. Design, development of Hyperion ASO, BSO cubes, partitioning, loading, performance tuning.
 * Design reports in web analysis, financial reporting. Design reports in interactive reporting. 
