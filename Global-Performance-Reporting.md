@@ -1,4 +1,4 @@
-Duration:	July 2007 – Feb 2010
+> Duration:	July 2007 – Feb 2010
 Tools:	 Hyperion System 9 BI+ (Analytic Services, IR, FR, WA) Informatica 7.1.4, Oracle 10g, SSAS, SSRS and SSIS
 Project Abstract:
 Global Performance reporting is reporting and analytical platform of the bank across the globe in Private Banking area.  It also provides MIS support to the users of Business community.
