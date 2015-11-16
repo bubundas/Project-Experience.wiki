@@ -15,7 +15,7 @@ CDBMS
 * Fine tuning of DW performance in RDBMS environments (Indexes, Views etc)
 
 **Internet Deployment of CDBMS**
-* Owner Identification of Data series to be provided to the public.
-o	Design of presentation format of data, navigation path etc
+* defined scope of data, ensure data quality, defined quality gates, as it was external reporting.
+* Design of presentation format of data, graph, layout, GUI, user experience, navigation etc
 
 **Tools:**	Hyperion Essbase Analytic Services 6x, ORACLE, Informatica PowerCenter (5.x), EIS, Business Objects (5.x), Hyperion Analyzer (6.5), , TOAD etc
