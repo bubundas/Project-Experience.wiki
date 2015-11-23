@@ -2,6 +2,9 @@
 
 **Project Abstract:**	
 CDBMS is an enterprise wide data warehouse, built around an integrated repository of actual and estimate data related to Banking Sector, External Sector, Financial Market etc., which is a state of the art decision support system within the central Bank.
+Also act as ODS which integrates data from several bank branches which includes population and survey data which is used for analytics, regulatory, internal and external reporting. 
+Internet enablement of data warehouse and opened up to entire world.
+
 
 **Role:**
 As business domain expert Indranil was responsible for 2 projects namely CDBMS and Internet enablement of CDBMS
