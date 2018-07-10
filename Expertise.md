@@ -13,12 +13,12 @@
 ***
 Has extensive hands-on experience in various tools and programming language
 
-Tools and programming languages: Microsoft BI suits (SSAS, MDX, SSIS,SSRS) , Hyperion System 9, Python, R, Mongo DB, Business Objects, Informatica and Oracle, C, Visual Basics & SAS.
+Tools and programming languages: Microsoft BI suits (SSAS, MDX, SSIS,SSRS), Hadoop - Big data platform, Hyperion System 9, Python, R, Mongo DB, Business Objects, Informatica and Oracle, C, Visual Basics & SAS.
 
 
-**Project management, agile methodology delivery and engagement management**
+**Project/program management, agile methodology delivery and engagement management**
 
-* Managing DW BI, MDM projects of team size of more than 20 members among distributed trams, stakeholder management, and commutation. Also worked as Scrum master. 
+* Managing data and MI team and MI and Analytics program/projects of team size of more than 20 members among distributed teams, stakeholder management, and commutation. 
 * Responsible for delivery management onsite, onsite-offshore, offshore mode. 
 * Engagement management of more than 30 onsite members, pre sales activities like requirement analysis, estimation, architecture and preparation of RFP of various Data Warehouse projects.
 * Involved in building Hyperion competency center developed strong team, defining competency road map, best practice, solutions, training etc.  Also involved in recruitment. 
