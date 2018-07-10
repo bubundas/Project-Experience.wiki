@@ -4,7 +4,8 @@
 
 **Role**
 1. Indranil is in-charge of end to end delivery of platform setup and deliveries multiple transformation program and projects.
-2. Indranil led team of architect, developers and tester to establish robust architecture, design, automated/reusable ETL, Quality assessment, test automation, framework to enable faster time to market and productivity.
+2. As the solution was built from scratch Indranil was involved in building team, evaluation of tools and technology setting up goal of platform and responsible to get all necessary approvals.
+3. Indranil led team of architect, developers and tester to establish robust architecture, design, automated/reusable ETL, Quality assessment, test automation, framework to enable faster time to market and productivity.
 3. Led evaluation of Cloudera Big data platform - tools and technology.
 
 
