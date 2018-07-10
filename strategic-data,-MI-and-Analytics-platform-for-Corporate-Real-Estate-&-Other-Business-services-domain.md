@@ -1,0 +1,2 @@
+To build a strategic data, MI and Analytics platform for Corporate Real Estate & Other Business services domain enabling business transformation covering MI, Analytics and Financial accounting. The solution includes traditional data warehouse, big data platform and finance 
+Corporate Real Estate Data hub & lake with real time data
