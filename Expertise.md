@@ -1,7 +1,7 @@
-**Data warehouse,data management, integration & Business Intelligence in Banking and Financial Institutions**
+**Data, MI and Analytics, data governance & management, Finance, Performance management & Business Intelligence in Banking and Financial domain, Corporate Real Estate domain**
 ***
 
-* 	Indranil has more than 17 years of experience of development, architecture, project management of full life cycle of data bank, data warehouse, business intelligence & master data management, performance management projects.
+* 	Indranil has more than 20 years of experience of development, architecture, program/project management of full life cycle of data hub, data bank, data warehouse, business intelligence & master data management, performance management projects.
 * 	He has extensive exposure to the banking and financial services domain. He has played a techno-functional lead and also worked in the functional area as business subject matter experts.
 * 	Has vast experience of data integration, data architecture, data quality, data security, workflow management, data modelling, MDDB (Cube) modelling, standard and analytical OLAP reporting, data processing, data processing, tabulation, compilation, analytics.
 * Business analysis, requirement analysis and define solution.
