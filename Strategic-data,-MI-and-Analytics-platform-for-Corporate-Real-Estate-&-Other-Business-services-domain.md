@@ -1,7 +1,11 @@
-Duration:	Sep 2016 – till date
+**Duration:**	Sep 2016 – till date
 
-To build a strategic data, MI and Analytics platform for Corporate Real Estate & Other Business services domain enabling business transformation covering multiple area such as data hub, MI, Analytics and Financial accounting. The solution includes traditional data warehouse, Cloudera big data platform providing multiple data interfaces and analytics and visualization tool.
+**Solution:** To build a strategic data, MI and Analytics platform for Corporate Real Estate & Other Business services domain enabling business transformation covering multiple area such as data hub, MI, Analytics and Financial accounting. The solution includes traditional data warehouse, Cloudera big data platform providing around 500 data interfaces and analytics and visualization capabilities. Additionally real time data interface and IoT/machine data analytics will be added as new capabilities.
 
-Role
+**Role**
 1. Indranil is in-charge of end to end delivery of platform setup and deliveries multiple transformation program and projects.
 2. Indranil led team of architect, developers and tester to establish robust architecture, design, automated/reusable ETL, Quality assessment, test automation, framework to enable faster time to market and productivity.
+3. Led evaluation of Cloudera Big data platform - tools and technology.
+
+
+**Tools and Technology:** Oracle, Informatica, Business Object, Tableau, Alteryx, Cloudera Big data platform
