@@ -1,4 +1,6 @@
 **Duration:** Oct 2015 - Sep 2016
+
+
 **Solution:**
 Developed analytics and reporting capabilities of accurate occupancy view based on trusted source of consistent global data enabling efficient space management and facilitate workforce strategy world wide. The solution is built on log/machine data and various transnational inventory management system,  The solution is built on modern next generation Big data, BI and analytics platform. Overall delivery was complex as it involves multi technology, various functional and technical teams.
 
