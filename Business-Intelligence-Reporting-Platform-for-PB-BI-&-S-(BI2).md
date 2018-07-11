@@ -14,5 +14,6 @@ It serves 8000 PB & WM end users which includes Client managers, controllers, sa
 * Engineered automation, platform stability and yielded performance
 * Established process around operations which includes production support, release management, environment management
 * Helped team successfully transition into agile delivery framework
+* Built offshore team and help smooth transition and built offshore-onsite delivery process.
 
 **Tools:**	Microsoft BI suits (SSAS, SQL Server, MDX, SSIS and SSRS version 2008 R2), Oracle 11g, Informatica, customised web portal
