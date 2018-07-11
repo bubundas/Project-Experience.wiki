@@ -1,4 +1,4 @@
-**Duration:** Oct 2015 - Sep 2016
+**Duration:** Dec 2015 - Sep 2016
 
 
 **Solution:**
