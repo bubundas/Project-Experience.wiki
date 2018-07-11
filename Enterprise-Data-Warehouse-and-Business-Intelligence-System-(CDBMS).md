@@ -7,7 +7,7 @@ Internet enablement of data warehouse and opened up to entire world.
 
 
 **Role:**
-As business domain expert Indranil was responsible for 2 projects namely CDBMS and Internet enablement of CDBMS
+As sub division in-charge & business domain expert Indranil was responsible for 2 projects namely CDBMS and Internet enablement of CDBMS
 CDBMS
 * Requirement Analysis, data modelling, data integration and ensure data quality standards by providing checks and automated rules.  
 * studying the source systems and designing of Data Warehouse schema and Implementation.
