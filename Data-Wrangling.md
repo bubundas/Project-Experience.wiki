@@ -1,5 +1,5 @@
-Project: Data Wrangling with MongoDB
-Name: Indranil Das
+Project: Udacity Data Wrangling with MongoDB
+Author: Indranil Das
 Date: 28.10.2015
 
 Lesson 6
