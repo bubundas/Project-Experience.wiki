@@ -1,1 +1,1 @@
-Indranil Das, id.indranil@gmail.com
+Indranil Das, https://ch.linkedin.com/in/idindranil/en
