@@ -13,4 +13,4 @@
 8. Involved in recruitment and built offshore and onsite team to deliver this strategic solution
 
 
-**Tools and Technology:** Oracle, Informatica, Business Object, Tableau, Alteryx, Cloudera Big data platform
+**Platform, Tools and Technology:** Oracle, Informatica, Business Object, Cloudera Big data platform - HDFS, Kudu, Impala, Kafka, Spark, Flume, Python, R, Tableau, Alteryx, Cloudera Big data platform
