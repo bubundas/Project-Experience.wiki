@@ -1,4 +1,4 @@
-### 2003-2011
+### Duration: 2003-2011
 
 1. Defined data model of Banking Supervision data for storing in Data Warehouse.
 2. Defined data model of Banking Forex transaction data for storing in Data Warehouse.
