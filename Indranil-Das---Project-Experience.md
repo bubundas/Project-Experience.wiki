@@ -1,4 +1,4 @@
-## **Project-Experience - Indranil Das**
+## **Project Experience**
 
 **Credit Suisse AG, Switzerland**
 * Master Data Management, Data Hub, Data Mart, Analytics for Corp. Real Estate and Business Services (web link)](https://github.com/bubundas/Project-Experience/wiki/Strategic-data,-MI-and-Analytics-platform-for-Corporate-Real-Estate,-HR--&-COO)
