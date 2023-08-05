@@ -11,5 +11,4 @@ Re architecture of COO - OnePPM (Project management) reporting solution which en
 Worked jointly with HR CDO and delivered multiple HR data initiatives which includes define data archival framework, data governance framework, data quality processes and dashboards.
 
 
-**Tools**
-Cloudera Big Data - Spark, Kafka, Python, Impala, Hive, Power BI, CDSW
+**Tools:**  Cloudera Big Data - Spark, Kafka, Python, Impala, Hive, Power BI, CDSW
