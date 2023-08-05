@@ -1,4 +1,6 @@
-Strategic HR data management solution and reporting system of HR which facilitates various data strategies and simplification of data architecture in the Bank
+**Duration:**	Oct 2021 - Till date
+
+**Project Abstract:**  Strategic HR data management solution and reporting system of HR which facilitates various data strategies and simplification of data architecture in the Bank
 
 **Role** 
 As Data Lead (Architecture and Team Lead) Indranil was involved in
