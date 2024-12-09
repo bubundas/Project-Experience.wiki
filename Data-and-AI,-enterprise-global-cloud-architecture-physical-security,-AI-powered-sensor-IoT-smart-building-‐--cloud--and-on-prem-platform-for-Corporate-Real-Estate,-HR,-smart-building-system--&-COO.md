@@ -17,6 +17,7 @@ Merger - Data harmonising strategy and integration of two large Organisation’s
 Leading Global Cloud architecture of Building Management System, Enterprise Physical Security, integrated AI powered efficient operations of buildings, predictive maintenance, risk modelling using advanced machine learning deep learning models. 
 
 Credit Suisse AG, Switzerland, Vice President
+
 Role: Products development, data Science, ML, architecture, engineering and sustainability data, machine learning and AI solutions, team mgmt., dev-ops, agile delivery, vendor service mgmt., RFP evaluation
 Corporate Real Estate, Building Engineering, Employee Services, and HR Data and Analytics - Data Governance, Architecture and Delivery of Global Data and AI Platform 
 
@@ -25,17 +26,17 @@ Delivered robust and scalable architecture, automation, enabled efficient/automa
 As SME and consultant of data governance and architecture helped and facilitated sponsors, owners in transformation, reaching target state.
 Delivered end to end product development, domain integrated architecture, data science projects
 
-1. Led and managed strategic Data and analytics platform, used for data exchange/distribution, MI and Machine Learning projects, financial accounting and analytics to deliver various strategic transformation programs and projects.
-2. Hands-on PoC with various suctions like Kafka steaming, KUDU table design, Alteryx, Power BI dashboards 
-3. Design and formulated Space and Occupancy dashboards based on Telemetry, Swipe, Logs and other reference data.
-4. Worked as SME with business and worked out several solution related CRE Business Transformation like  Swiss VAT reclaim, Occupancy Financial Planning and Budgeting, Real Time Occupancy, 
-5. Formulate and design of Automated development tool for processing data pipelines (ETL, Data Processing)
-6. As the solution was built from scratch Indranil was involved in building team, evaluation of tools and technology setting up goal of platform and responsible to get all necessary approvals.
-7. Led & implemented Data Governance, data management process involving senior business leaders which enabled various transformation in Corporate Real Estate and other business services in the bank.
-8. Indranil led team of architect, developers and tester to establish robust architecture, design, automated/reusable ETL, Quality assessment, test automation, framework to enable faster time to market and productivity.
-9. Led evaluation of Cloudera Big data platform - tools and technology.
-10. Implementation of DevOps - Agile based delivery, automated testing, CI/CD using Jenkins, Containerisation using Kubernetes.
-11. Being a central platform manages many stakeholders with business and IT within and outside the department.
-12. Involved in recruitment and built offshore and onsite team to deliver this strategic solution
+Led and managed strategic Data and analytics platform, used for data exchange/distribution, MI and Machine Learning projects, financial accounting and analytics to deliver various strategic transformation programs and projects.
+Hands-on PoC with various suctions like Kafka steaming, KUDU table design, Alteryx, Power BI dashboards 
+Design and formulated Space and Occupancy dashboards based on Telemetry, Swipe, Logs and other reference data.
+Worked as SME with business and worked out several solution related CRE Business Transformation like  Swiss VAT reclaim, Occupancy Financial Planning and Budgeting, Real Time Occupancy, 
+Formulate and design of Automated development tool for processing data pipelines (ETL, Data Processing)
+As the solution was built from scratch Indranil was involved in building team, evaluation of tools and technology setting up goal of platform and responsible to get all necessary approvals.
+Led & implemented Data Governance, data management process involving senior business leaders which enabled various transformation in Corporate Real Estate and other business services in the bank.
+Indranil led team of architect, developers and tester to establish robust architecture, design, automated/reusable ETL, Quality assessment, test automation, framework to enable faster time to market and productivity.
+Led evaluation of various data platform, solutions, tools and technology.
+Implementation of DevOps - Agile based delivery, automated testing, CI/CD using Jenkins, Containerisation using Kubernetes.
+Being a central platform manages many stakeholders with business and IT within and outside the department.
+Involved in recruitment and built offshore and onsite team to deliver this strategic solution
 
 **Platform, Tools and Technology:** Azure, AKS, SQL Server, Databricks, Tensorflow, Python, Spark, Oracle, Informatica, Business Object, Cloudera Big data  HDFS, Kudu, Impala, Kafka, Spark, Flume, R, Tableau, Alteryx, Cloudera Big data platform
